@@ -45,6 +45,28 @@ const images = [
   'media/nehty25.webp',
   'media/nehty21.webp',
 
+  'media/nehty44.webp',
+  'media/nehty45.webp',
+  'media/nehty46.webp',
+  'media/nehty47.webp',
+
+  'media/nehty48.webp',
+  'media/nehty49.webp',
+  'media/nehty50.webp',
+  'media/nehty51.webp',
+
+  'media/nehty52.webp',
+  'media/nehty53.webp',
+  'media/nehty54.webp',
+  'media/nehty55.webp',
+
+  'media/nehty56.webp',
+  'media/nehty57.webp',
+  'media/nehty58.webp',
+  'media/nehty59.webp',
+
+  'media/nehty60.webp',
+
 ];
 
 const carouselTrack = document.getElementById('carousel-track');
