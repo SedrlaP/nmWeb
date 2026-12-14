@@ -1,8 +1,5 @@
 [
   {
-    "foto": "/media/galerie/nehty40.webp"
-  },
-  {
     "foto": "/media/galerie/nehty42.webp"
   },
   {
@@ -19,6 +16,9 @@
   },
   {
     "foto": "/media/galerie/nehty39.webp"
+  },
+  {
+    "foto": "/media/galerie/nehty40.webp"
   },
   {
     "foto": "/media/galerie/nehty41.webp"
@@ -157,8 +157,5 @@
   },
   {
     "foto": "/media/galerie/nehty60.webp"
-  },
-  {
-    "foto": "/media/galerie/img-8353.jpeg"
   }
 ]
