@@ -1,0 +1,20 @@
+# Konfigurace Pages CMS (https://pagescms.org)
+media:
+  input: media/galerie
+  output: /media/galerie
+  extensions: [jpg, jpeg, png, webp, heic, heif]
+  rename: safe
+  maxsize: 25MB
+
+content:
+  - name: galerie
+    label: Galerie nehtů
+    type: file
+    path: data/gallery.json
+    format: json
+    list: true
+    fields:
+      - name: foto
+        label: Fotka
+        type: image
+        required: true
